@@ -1,0 +1,12 @@
+{
+  "posts": [
+    { "id": 1, "title": "Introduction to SwiftUI" },
+    { "id": 2, "title": "Building iOS Apps" },
+    { "id": 3, "title": "Fund Recommendations 101" }
+  ],
+  "funds": [
+    { "id": 1, "name": "Vanguard S&P 500", "ticker": "VOO", "category": "Index" },
+    { "id": 2, "name": "Fidelity Growth", "ticker": "FDGRX", "category": "Growth" },
+    { "id": 3, "name": "Schwab Total Bond", "ticker": "SCHZ", "category": "Bond" }
+  ]
+}
